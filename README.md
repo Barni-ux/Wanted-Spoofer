@@ -14,7 +14,7 @@ Changing these identifiers makes the same PC appear to be a different device.
 
 ##Help
 
-If you get an error or need help feel free to add me on discord: xauoshyuyngf879xacw8976c4t372sdv  (yes thats my actual dc)
+If you get an error or need help feel free to message me on discord: xauoshyuyngf879xacw8976c4t372sdv  (yes thats my actual dc)
 
 ## Pricing
 
