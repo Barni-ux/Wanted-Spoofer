@@ -12,6 +12,10 @@ Changing these identifiers makes the same PC appear to be a different device.
 - **Windows Product ID** — A code identifying the installed copy of Windows.
 - **Computer name** — The PC’s name on the network.
 
+##Help
+
+If you get an error or need help feel free to add me on discord: xauoshyuyngf879xacw8976c4t372sdv  (yes thats my actual dc)
+
 ## Pricing
 
 I offer Wanted Spoofer for free. I never charge for access.
