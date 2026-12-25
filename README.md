@@ -3,6 +3,13 @@
 I built Wanted Spoofer to change the hardware, network, and Windows identifiers a PC reports.
 Changing these identifiers makes the same PC appear to be a different device.
 
+# 🚀 How to Get Started
+1. Download and extract Wanted Spoofer from releases.
+2. Run as Administrator and enter the number of the option you want to spoof.
+3. Wait for "Restarting your PC in 5 seconds". It restarts automatically.
+4. Log back in.
+5. Enjoy!
+
 ## Featured capabilities
 
 - **Hardware serial numbers** — Wanted Spoofer changes the serial numbers that applications read for hardware components.
