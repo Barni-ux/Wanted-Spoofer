@@ -1,0 +1,17 @@
+# Wanted Spoofer
+
+I built Wanted Spoofer to change the hardware, network, and Windows identifiers a PC reports.
+Changing these identifiers makes the same PC appear to be a different device.
+
+## Featured capabilities
+
+- **Hardware serial numbers** — Wanted Spoofer changes the serial numbers that applications read for hardware components.
+- **MAC addresses** — It changes the MAC address a network adapter presents on the local network.
+- **Machine GUID** — An ID assigned during Windows setup.
+- **SQM Machine ID** — A device ID used in Microsoft feedback reports.
+- **Windows Product ID** — A code identifying the installed copy of Windows.
+- **Computer name** — The PC’s name on the network.
+
+## Pricing
+
+I offer Wanted Spoofer for free. I never charge for access.
