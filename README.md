@@ -15,3 +15,6 @@ Changing these identifiers makes the same PC appear to be a different device.
 ## Pricing
 
 I offer Wanted Spoofer for free. I never charge for access.
+
+<img width="1881" height="836" alt="wanted spoofer terminal" src="https://github.com/user-attachments/assets/fd958142-ba32-4807-8159-2bf1a4978671" />
+
